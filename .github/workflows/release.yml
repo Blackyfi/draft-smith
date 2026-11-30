@@ -20,6 +20,7 @@ jobs:
         include:
           - platform: windows-latest
     runs-on: ${{ matrix.platform }}
+    environment: release
     # Job-level env so step `if:` conditions can read it — a step's own `env:` block is NOT in
     # scope for that step's `if:`, which evaluates first.
     env:
